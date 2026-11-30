@@ -8,3 +8,11 @@
 // Type "Aisha" and click: "Hello, Aisha".
 
 // your code
+const nameDisplay = document.getElementById("name")
+const btn = document.getElementById("greet")
+const messageDisplay = document.getElementById("message")
+
+btn.addEventListener("click", ()=>{
+    const name = nameDisplay.value.trim();
+    messageDisplay.textContent = `Hello ${name}`
+})
